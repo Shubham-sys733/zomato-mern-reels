@@ -1,0 +1,52 @@
+/* Mobile-first layout
+.add-video-container {
+  gap: 15px;
+}
+
+.video-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.input-label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-color, #333);
+}
+
+.input-field {
+  margin-top: 5px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.textarea-field {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.btn-submit {
+  background-color: var(--primary-color, #1a73e8);
+  color: #fff;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: var(--primary-dark, #155ab6);
+}
+
+/* Tablet breakpoint */

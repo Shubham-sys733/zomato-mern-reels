@@ -1,0 +1,52 @@
+/* Landing page container */
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Headings */
+.landing-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.landing-container p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Button wrapper */
+.landing-buttons {
+  display: flex;
+  gap: 4rem; /* spacing between User and Partner */
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Each role block */
+.landing-buttons div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Buttons */
+.landing-buttons .button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  text-decoration: none;
+  color: white;
+  background-color: #4caf50; /* green */
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.landing-buttons .button:hover {
+  background-color: #45a049;
+}

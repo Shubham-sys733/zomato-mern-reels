@@ -1,0 +1,53 @@
+.add-video-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels and inputs */
+.add-video-container label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+  font-size: 14px;
+}
+
+.add-video-container input[type="text"],
+.add-video-container textarea,
+.add-video-container input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-video-container button {
+  padding: 12px;
+  background-color: #4f46e5; /* primary color from theme.css */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-video-container button:hover {
+  background-color: #4338ca;
+}
+
+/* Mobile first: small screens */
+@media (min-width: 640px) {
+  .add-video-container {
+    padding: 25px;
+  }
+}
